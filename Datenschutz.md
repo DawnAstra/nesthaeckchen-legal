@@ -1,12 +1,14 @@
 # Datenschutzerklärung
 
-**Version:** 1.2  
-**Stand:** 04.05.2026
+**Version:** 1.3  
+**Stand:** 28.11.2026
 
 ## 1. Verantwortlicher
 Astrid Matz
 Hohentwielstr. 13, 78194 Immendingen  
 E-Mail: app@mymatz.de · Tel.: 015231781947
+
+Die Anbieterin ist verantwortlich für die Daten, die bei In-App-Käufen (Abschnitt 6, RevenueCat) und bei Support-Anfragen anfallen. Für die Betreuungsdaten (Kinder, Eltern, Mitarbeitende, Anwesenheiten, Berichte, Rechnungen) ist die Tagespflegeperson verantwortlich, die die App nutzt. Diese Daten liegen nur auf ihrem Gerät. Die Anbieterin hat darauf keinen Zugriff.
 
 ## 2. Zwecke und Rechtsgrundlagen
 
@@ -34,7 +36,7 @@ Personenbezogene Daten werden in der App zu folgenden Zwecken verarbeitet:
   Rechtsgrundlage:Einwilligung, Art. 6 Abs. 1 lit. a DSGVO.  
   Die Einwilligung kann jederzeit mit Wirkung für die Zukunft widerrufen werden.
 
-Hinweis: Die App arbeitet standardmäßig offline mit lokaler Speicherung auf dem Endgerät. Eine Übermittlung an Dritte erfolgt nur, wenn Nutzer aktiv Dokumente (z. B. PDF-Berichte/Backups/Debugreports) teilen.
+Hinweis: Die App arbeitet standardmäßig offline mit lokaler Speicherung auf dem Endgerät. Betreuungsdaten werden nur dann an Dritte übermittelt, wenn Nutzer aktiv Dokumente teilen (z. B. PDF-Berichte, Backups, Debug-Reports). Ausgenommen ist die Abwicklung von In-App-Käufen über RevenueCat (siehe Abschnitt 6).
 
 ## 3. Kategorien personenbezogener Daten
 
@@ -61,7 +63,8 @@ Daten zur Betreuungsorganisation sind für die Vertragserfüllung erforderlich.
 - Keine automatische Cloud-Übermittlung der Betreuungsdaten. Stamm-, Planungs-, Anwesenheits- und Abrechnungsdaten werden ausschließlich lokal auf dem Endgerät gespeichert.  
 - Bewusste Weitergabe durch Benutzer: Beim Export/Teilen von PDF-Berichten, Rechnungs-PDFs/-XMLs oder ZIP-Backups über das Betriebssystem können Daten an den vom Nutzer gewählten Dienst übermittelt werden (z. B. E-Mail, Messenger, Cloud-Speicher). Für diese Übermittlung ist der Nutzer verantwortlich.  
 - Rechnungsversand per E-Mail: Wird die Funktion „Rechnung per E-Mail versenden" genutzt, öffnet sich die System-Mail-App des Endgeräts mit vorausgefüllter Empfängeradresse, Betreff, Text und PDF-Anhang. Der eigentliche Versand erfolgt durch den vom Nutzer eingerichteten E-Mail-Dienst — die App selbst übermittelt keine Daten an externe Server.
-- In-App-Käufe (RevenueCat): Für die technische Abwicklung der Vollversion wird der Dienst RevenueCat (RevenueCat, Inc., 642 Moulton Ave, Los Angeles, CA 90031, USA) eingesetzt. RevenueCat erhält einen anonymen App-internen Nutzer-Identifier sowie Kauf-Events; personenbezogene Stamm-, Betreuungs- oder Abrechnungsdaten werden nicht übermittelt. Datenschutzerklärung: https://www.revenuecat.com/privacy/
+- In-App-Käufe (RevenueCat): Für die technische Abwicklung der Vollversion wird der Dienst RevenueCat eingesetzt (RevenueCat, Inc., 1032 East Brandon Boulevard, PMB 3003, Brandon, FL 33511, USA). RevenueCat ist als Auftragsverarbeiter tätig, auf Grundlage eines Auftragsverarbeitungsvertrags nach Art. 28 DSGVO, und setzt seinerseits weitere Unterauftragsverarbeiter ein. Beim Start der App und bei Käufen erhält RevenueCat folgende Daten: einen anonymen, zufällig erzeugten Nutzer-Identifier, Kauf- und Abo-Daten (Produkt, Zeitpunkt, Status), technische Geräte- und App-Informationen (z. B. Betriebssystem, App-Version, Land, Sprache) sowie die IP-Adresse. Stamm-, Betreuungs- und Abrechnungsdaten werden nicht übermittelt. Datenschutzerklärung von RevenueCat: https://www.revenuecat.com/privacy/
+- Zahlungsabwicklung (Google Play): Die Zahlung selbst wickelt Google Play ab (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Google verarbeitet die Zahlungsdaten in eigener Verantwortung. Es gelten die Datenschutzbestimmungen von Google: https://policies.google.com/privacy
 - Support-Mails: Wenn der Nutzer den Support kontaktiert, kann eine anonyme, App-interne Nutzer-ID mitgesendet werden, um Anfragen zuordnen zu können. Optional erstellte Debug-Reports enthalten keine Klartext-Namen oder -Adressen (Eltern- und Kindernamen, Anschriften werden vor dem Export entfernt; siehe Abschnitt 7).
 - Sonstige Auftragsverarbeiter werden nicht eingesetzt.
 
@@ -73,8 +76,9 @@ Eine Weitergabe erfolgt nur, wenn der Nutzer die Datei bewusst weiterleitet (z. 
 
 ## 8. Drittlandtransfer
 
-Durch die Nutzung der App an sich erfolgt keine Übermittlung in Drittländer.  
-Eine Übermittlung kann stattfinden, wenn Nutzer Daten aktiv exportieren/teilen (z. B. per E-Mail, Messenger, Cloud-Speicher) oder wenn das Betriebssystem des Nutzers App-/Geräte-Backups erstellt (z. B. iCloud/Google-Backup). In diesen Fällen verarbeiten die vom Nutzer gewählten Dienste die Daten in eigener Verantwortlichkeit und es kann zu Übermittlungen in Drittländer (z. B. USA) kommen. Bitte beachten Sie die jeweiligen Datenschutzhinweise dieser Dienste.  
+Betreuungsdaten werden durch die Nutzung der App an sich nicht in Drittländer übermittelt.  
+Die in Abschnitt 6 genannten Kaufdaten werden an RevenueCat in die USA übermittelt. Grundlage dafür sind die EU-Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO), die Bestandteil des Auftragsverarbeitungsvertrags mit RevenueCat sind.  
+Eine weitere Übermittlung kann stattfinden, wenn Nutzer Daten aktiv exportieren/teilen (z. B. per E-Mail, Messenger, Cloud-Speicher) oder wenn das Betriebssystem des Nutzers App-/Geräte-Backups erstellt (z. B. iCloud/Google-Backup). In diesen Fällen verarbeiten die vom Nutzer gewählten Dienste die Daten in eigener Verantwortlichkeit und es kann zu Übermittlungen in Drittländer (z. B. USA) kommen. Bitte beachten Sie die jeweiligen Datenschutzhinweise dieser Dienste.  
 
 ## 9. Speicherdauer
 
@@ -90,13 +94,13 @@ Konkret:
 
 ## 10. Rechte der Betroffenen
 
-Betroffene (Kinder über die Sorgeberechtigten) haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch sowie Widerruf erteilter Einwilligungen (mit Wirkung für die Zukunft). Zuständig ist die verantwortliche Stelle (Tagespflegeperson)
+Betroffene (Kinder über die Sorgeberechtigten) haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch sowie Widerruf erteilter Einwilligungen (mit Wirkung für die Zukunft). Für diese Daten ist die verantwortliche Stelle zuständig, also die Tagespflegeperson. Für Daten aus In-App-Käufen und Support-Anfragen ist die Anbieterin zuständig (Abschnitt 1).
 
 Beschwerden können bei der zuständigen Datenschutzaufsichtsbehörde eingelegt werden (z. B. LfDI Baden-Württemberg).
 
 ## 11. Sicherheit
 
-Daten werden lokal gespeichert. Wir empfehlen Geräte-Sperre/-Verschlüsselung des Endgeräts, regelmäßige Backups und eine sichere Weitergabe (z. B. passwortgeschützte PDFs/Archive). Beachte, dass Backup-ZIPs personenbezogene Daten Dritter (Eltern) enthalten können — sie sollten nicht ungeschützt in öffentlichen oder geteilten Cloud-Ordnern abgelegt werden.
+Daten werden lokal gespeichert. Wir empfehlen Geräte-Sperre/-Verschlüsselung des Endgeräts, regelmäßige Backups und eine sichere Weitergabe (z. B. passwortgeschützte PDFs/Archive). Backup-ZIPs können personenbezogene Daten Dritter (Eltern) enthalten. Sie sollten nicht ungeschützt in öffentlichen oder geteilten Cloud-Ordnern abgelegt werden.
 
 ## 12. Automatisierte Entscheidungen
 
